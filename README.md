@@ -1,6 +1,8 @@
 ### W
 
-Building bridge.
+<p align="center">
+  <img src="./assets/v1b3x0r-readme-nature-labs-orz.webp" width="100%" alt="Living Memory ecosystem">
+</p>
 
 ## 🛳️ now shipping
 
