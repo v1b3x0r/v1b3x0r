@@ -1,6 +1,6 @@
 ### W
 
-Building tools that turn signals into meaning.
+Building bridge.
 
 ## 🛳️ now shipping
 
