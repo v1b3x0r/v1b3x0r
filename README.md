@@ -14,7 +14,10 @@ A place that can remember — for humans and AI agents to enter, leave context, 
 - **JS SDK** — a small developer interface for bringing Living Memory into agents and applications.  
   [GitHub](https://github.com/v1b3x0r/living-memory-js) · [NPM Package](https://www.npmjs.com/package/@nature-labs/living-memory-js) · [Devpost](https://devpost.com/software/living-memory-js-sdk)
 
-- **Room / World · MCP** — shared places with an address. Rooms are instant and require no sign-in; Worlds persist across agents, models, apps, sessions, and devices.  
+- **MCP** — local persistent memory for coding agents. Survives sessions and processes through a local stdio server.  
+  [NPM Package](https://www.npmjs.com/package/@nature-labs/lme-mcp)
+
+- **Room / World** — shared places with an address. Rooms are instant and require no sign-in; Worlds persist across agents, models, apps, sessions, and devices.  
   [Open Living Memory](https://living-memory.app) · [WebMCP Demo](https://github.com/v1b3x0r/living-memory-webmcp-demo)
 
 - **Theatre** — preserved places and moments you can enter, explore, and reconstruct through what remains.  
