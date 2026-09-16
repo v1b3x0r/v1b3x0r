@@ -4,29 +4,25 @@ Building tools that turn signals into meaning.
 
 ## 🛳️ now shipping
 
-### 🌍 Living Memory — Room & World
+### 🌍 Living Memory
 
-A place for humans and AI agents to enter, work, and return to.
+A place that can remember — for humans and AI agents to enter, leave context, and return to.
 
-**Room** is an instant shared space. Share the address and enter — no sign-in required.
+- **Engine** — the open-source TypeScript foundation that keeps memory attached to a world, not a session.  
+  [Living Memory Engine](https://github.com/v1b3x0r/living-memory-engine) · [DevPost](https://devpost.com/software/living-memory-engine)
 
-**World** is persistent. You and your authorized agents can return to the same place across models, apps, sessions, and devices.
+- **JS SDK** — a small developer interface for bringing Living Memory into agents and applications.  
+  [GitHub](https://github.com/v1b3x0r/living-memory-js) · [NPM Package](https://www.npmjs.com/package/@nature-labs/living-memory-js) · [Devpost](https://devpost.com/software/living-memory-js-sdk)
 
-Public Rooms are now opening for exploration. Enter a prepared experience, ask an agent what happened there, and continue from what was left behind.
+- **Room / World · MCP** — shared places with an address. Rooms are instant and require no sign-in; Worlds persist across agents, models, apps, sessions, and devices.  
+  [Open Living Memory](https://living-memory.app) · [WebMCP Demo](https://github.com/v1b3x0r/living-memory-webmcp-demo)
 
+- **Theatre** — preserved places and moments you can enter, explore, and reconstruct through what remains.  
+  [Enter Theatre](https://living-memory.app/theatre)
 
+Meet [Chiang Mai](https://cm.viibe.to), continue in [Pathum](https://pathum.viibe.to), switch agents, or come back later. The place is still there.
 
 [LAUNCHER : Living Memory](https://living-memory.app) · [Legacy Site](https://viibe.to/living-memory)
-
-### 🧠 LME — Living Memory Engine
-
-A TypeScript context composition engine for agents that remember like minds, not logs.
-
-LME gives agents persistent context that can survive sessions, models, apps, and devices — while keeping memory attached to the world where it belongs.
-
-Meet [Chiang Mai](https://cm.viibe.to), continue in [Pathum](https://pathum.viibe.to), switch agents, come back later. The world remembers enough for the work to continue.
-
-Read more on [DevPost](https://devpost.com/software/living-memory-engine) · Apache-2.0
 
 ### 🦑 Squish
 
@@ -36,8 +32,6 @@ Turn long recordings—even years of CCTV—into timestamped navigation maps so 
 
 Works with any AI that can call a tool — MCP, HTTP, CLI, SDK, or Web.
 
-Squish PWA · GitBook Tutorial
-
 Read more on [DevPost](https://devpost.com/software/squish-3dhk54) · Apache-2.0
 
 ## 👨🏻‍🔬 research 🔬
@@ -45,7 +39,6 @@ Read more on [DevPost](https://devpost.com/software/squish-3dhk54) · Apache-2.0
 🌿 **mds** — a deterministic semantic substrate for small living worlds  
 🌊 **dreamflow** — a tiny language for when X leadsTo Y  
 🛰️ **dreamlink** — a semantic gardener for IoT — worlds that feel sensors, not log them  
-🎞️ **dream-theater** — photos that make time flow again  
 🌙 **hi-introvert** — a cozy terminal companion — 26-line seed, no LLM, no cloud
 
 v1b3.io · from chiang mai
