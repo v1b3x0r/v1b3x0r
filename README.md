@@ -32,7 +32,7 @@ Turn long recordings—even years of CCTV—into timestamped navigation maps so 
 
 Works with any AI that can call a tool — MCP, HTTP, CLI, SDK, or Web.
 
-[Web App](https://getsquish.app) · [GitBook](https://getsquish.gitbook.io/squish) · [DevPost](https://devpost.com/software/squish-3dhk54) · Apache-2.0
+[ChatGPT Plugin](https://chatgpt.com/plugins/plugin_asdk_app_6a520264a5cc81918fc007191c901f9f?q=squish) · [Web App](https://getsquish.app) · [GitBook](https://getsquish.gitbook.io/squish) · [DevPost](https://devpost.com/software/squish-3dhk54) · Apache-2.0
 
 ## 👨🏻‍🔬 research 🔬
 
