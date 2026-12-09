@@ -1,14 +1,26 @@
 ### W
 
+Retro-Futurist Alchemist · from Chiang Mai
+
+I like building software, experimenting with interfaces, and revisiting old ideas with new tools.
+
 <p align="center">
   <img src="./assets/v1b3x0r-readme-nature-labs-orz.webp" width="100%" alt="Living Memory ecosystem">
 </p>
 
-## 🛳️ now shipping
+## currently working on
+
+### Living Memory Desktop
+
+A desktop application for storing memories in a structured way and sharing them with AI via MCP when you choose.
+
+[Free downloads](https://living-memory.app/desktop) · [Living Codex](https://github.com/v1b3x0r/living-codex)
+
+## other projects
 
 ### 🌍 Living Memory
 
-A place that can remember — for humans and AI agents to enter, leave context, and return to.
+Tools for storing and sharing memory across applications and agents.
 
 - **Engine** — the open-source TypeScript foundation that keeps memory attached to a world, not a session.  
   [Living Memory Engine](https://github.com/v1b3x0r/living-memory-engine) · [DevPost](https://devpost.com/software/living-memory-engine)
